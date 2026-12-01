@@ -1,4 +1,4 @@
-# Olá! Eu sou o Victor Hugo 👋
+# Olá! Eu sou o Victor!
 
 Desenvolvedor Full-Stack em **Brasília, DF**, focado em construir aplicações web modernas com **TypeScript**, **Next.js**, **Node.js** e **Docker**.
 
@@ -16,14 +16,14 @@ Desenvolvedor Full-Stack em **Brasília, DF**, focado em construir aplicações 
 
 ---
 
-### 🚀 Projetos em Destaque
+### Projetos em Destaque
 
 - **[Dogs Next](https://github.com/VicHide/dogs-next)** — Rede social para cachorros feita com **Next.js 14 (App Router)**, **React 18**, **TypeScript**, Server Actions, rotas paralelas/interceptadas e gráficos com Victory.
 - **[LMS Node](https://github.com/VicHide/lms-node)** — Sistema de gerenciamento de cursos em **Node.js 24** com **TypeScript** nativo, **SQLite**, geração de certificados em PDF, **Caddy** e **Docker Compose**.
 
 ---
 
-### 📊 Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=VicHide&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
